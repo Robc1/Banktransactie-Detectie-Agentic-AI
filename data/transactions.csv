@@ -1,0 +1,9 @@
+transaction_id,account_id,amount,date,description
+1,ACC001,1200,2025-09-01,salary
+2,ACC001,-500,2025-09-02,rent
+3,ACC002,-2000,2025-09-02,transfer
+4,ACC001,-5000,2025-09-05,special crypto purchase
+5,ACC003,-50,2025-09-05,coffee
+6,ACC002,-7000,2025-09-06,car payment
+7,ACC001,-10,2025-09-06,spotify
+8,ACC003,-15000,2025-09-07,luxury watch
